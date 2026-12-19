@@ -75,3 +75,13 @@ Repo: `yutu77736-ui/New-Game-3D` (branch main), diperbarui tiap tahap kecil.
 - UI Unity Canvas flat matte: minimap+dot, bar HP/stamina/XP, pill zona, preset/jarak, joystick lingkaran, tombol SERANG/SPRINT/LOMPAT/BICARA lingkaran. Paket com.unity.ugui ditambah.
 - APK ar-project1-tahap2b.apk 36464517 byte SHA-256 60dd2e20a941f48f9b0bd237a873b319a8ba22d2eb4a61a32d8833b1190b34fc versionCode6 versionName0.3.1-tahap2b minSdk25 target36 ARMv7+ARM64 lengkap signature v2 verifies. Gradle sukses 18m33s.
 - Belum teruji HP fisik Tahap2B.
+
+## Update Tahap 2C (UI magenta/normals/collider/skybox)
+- Tes HP 2B: pohon/rumah tegak, tekstur mulus, kamera stabil. Bug UI Canvas magenta, aset tembus pandang, karakter/kamera nembus.
+- Tim: Astra arsitektur collider/UI shader 198867 billed, GLM review visual 30383 billed, Muse eksekusi Blender+Unity.
+- UI: Always Included UI/Default+UI/DefaultETC1+Sprites/Default+Skybox/Procedural, material UIMat asset UI/Default direferensikan langsung ke Image/Text.
+- Blender: recalculate normals outside Tree/House/Rock/Hunter, Solidify dinding House, ekspor ulang FBX (klip Hunter idle/walk/run/jump utuh).
+- Collider: rumah Box, pohon Capsule batang, batu Sphere, tenda Capsule+pagar Goblin Box, gunung MeshCollider statis non-convex, layer env 9 masuk SphereCast kamera (mask exclude pemain saja).
+- Suasana: skybox procedural gradasi biru, fog tipis 90-210m senada langit, directional hangat 1.05, ambient biru lembut.
+- APK ar-project1-tahap2c.apk 36507697 byte SHA-256 89dc3c3d3971b7d6ff20fdcb8f06e0521af8f3e2ebd31a46e8e743b89e6f43b8 versionCode7 versionName0.3.2-tahap2c minSdk25 ARMv7+ARM64. Gradle sukses 17m.
+- Belum teruji HP fisik Tahap2C.
