@@ -56,3 +56,12 @@ Repo: `yutu77736-ui/New-Game-3D` (branch main), diperbarui tiap tahap kecil.
 - Perbaikan: fingerId ketat joystick kiri vs kamera kanan, TouchPhase.Began reset lastTouchPos delta frame pertama diabaikan, base joystick fixed kiri bawah, kamera free-look orbit GTA tengah-belakang atas gerak relatif yaw360 pitch-15..65 spherecast tombol Jarak Dekat/Sedang/Jauh, material Unlit/Color langsung Desa hijau cerah Elf hijau tua Dwarf abu Goblin cokelat sungai biru, light0.7 ambient0.22, UI tombol lebar teks LOMPAT/SPRINT/Preset tidak terpotong.
 - APK ar-project1-tahap1.1.apk 23.300.233 byte SHA-256 13173858f15e7494dcefb33ed31241cebd260556f03961b52ca0b92ba9fea033 versionCode4 versionName0.2.1-tahap1.1 minSdk25 target36 ARMv7+ARM64 lengkap signature v2 verifies. Build Gradle sukses 11m30s.
 - Belum teruji HP fisik Tahap1.1.
+
+## Update Tahap 2A (fix kamera multi-touch + Hunter Blender)
+- Tes HP 1.1: warna/UI/FPS30 beres; kamera flicker saat joystick/SPRINT/LOMPAT/swipe, dunia primitive polos.
+- Tim: Astra arsitektur kamera (game-baru-openworld/astra-kamera-tahap2a.md), GLM review visual 50133 billed + review preview Hunter 19316 billed, Muse eksekusi Blender+Unity.
+- Fix kamera: simulateMouseWithTouches=false, hanya Input.touches per fingerId (joystick/sprint/jump/preset/jarak/kamera terpisah), rect UI koordinat y dibalik ToGui, Began delta0, clamp delta +-40px, spherecast exclude layer pemain (8), OnGUI hanya visual (Canvas UGUI tidak ada di manifest, manual touch rect dipakai).
+- Blender: Hunter 4616 tris rig humanoid 23 tulang animasi Idle/Walk/Run/Jump, atlas1024 ETC2 1 material; Tree510 House558 Rock328 atlas env1024 bersama. Preview your_files/ar-project1-hunter-blender-preview.png. GLM: siluet6 proporsi7 tudung8 zirah7 TPS6 risiko manikin sedang-tinggi.
+- Visual: tanah/jalan/batu/kayu tekstur prosedural512 ETC2, gunung gradasi tekstur, directional hangat, blob shadow pemain/pohon/rumah, rumah+pohon+batu Blender di Desa.
+- APK ar-project1-tahap2a.apk 25231093 byte SHA-256 36586a4626aefa863463228c0aabdadc1e0392984ddb672b09dd56bbe5d95b72 versionCode5 versionName0.3.0-tahap2a minSdk25 target36 ARMv7+ARM64 lengkap. Build Gradle sukses 8m21s.
+- Belum teruji HP fisik Tahap2A.
