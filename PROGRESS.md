@@ -65,3 +65,13 @@ Repo: `yutu77736-ui/New-Game-3D` (branch main), diperbarui tiap tahap kecil.
 - Visual: tanah/jalan/batu/kayu tekstur prosedural512 ETC2, gunung gradasi tekstur, directional hangat, blob shadow pemain/pohon/rumah, rumah+pohon+batu Blender di Desa.
 - APK ar-project1-tahap2a.apk 25231093 byte SHA-256 36586a4626aefa863463228c0aabdadc1e0392984ddb672b09dd56bbe5d95b72 versionCode5 versionName0.3.0-tahap2a minSdk25 target36 ARMv7+ARM64 lengkap. Build Gradle sukses 8m21s.
 - Belum teruji HP fisik Tahap2A.
+
+## Update Tahap 2B (tegak/skala/kamera dekat/tekstur/UI Canvas)
+- Tes HP 2A: kamera flicker hilang, joystick stabil, Hunter tampil, FPS29-30. Bug pohon/rumah tidur, skala/kaki/kamera jauh, tekstur kotak, UI OnGUI.
+- Tim: Astra arsitektur UI/skala/kamera 288971 billed (terpotong di max_tokens, keputusan awal dipakai), GLM review referensi unnamed.jpg 40488 billed, Muse eksekusi.
+- Fix Y-up: wrapper holder yaw, rotasi root FBX dipertahankan (sebelumnya tertimpa Euler Y), pivot dasar tanah. Pohon semua zona skala tinggi5.1-8.7m, batu0.6-1.6m, rumah tegak, tenda Goblin tegak bertekstur, Hunter skala0.95=1.75m kaki nempel blob.
+- Kamera Dekat4m/Sedang6.5m/Jauh10m target1.55m pitch awal8.
+- Tekstur seamless value-noise periodik512 ETC2 Bilinear Repeat, ground repeat10x/chunk, sungai toska riak, gunung smooth shared-verts gradasi batu.
+- UI Unity Canvas flat matte: minimap+dot, bar HP/stamina/XP, pill zona, preset/jarak, joystick lingkaran, tombol SERANG/SPRINT/LOMPAT/BICARA lingkaran. Paket com.unity.ugui ditambah.
+- APK ar-project1-tahap2b.apk 36464517 byte SHA-256 60dd2e20a941f48f9b0bd237a873b319a8ba22d2eb4a61a32d8833b1190b34fc versionCode6 versionName0.3.1-tahap2b minSdk25 target36 ARMv7+ARM64 lengkap signature v2 verifies. Gradle sukses 18m33s.
+- Belum teruji HP fisik Tahap2B.
